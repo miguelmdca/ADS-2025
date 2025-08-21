@@ -1,0 +1,348 @@
+/* Reset e configurações básicas  de margem*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Corpo */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Configurações do Cabeçalho */
+header {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+/* Parte onde fica a logo e os botões de "ações" */
+.cabecalho-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* COnfigurações da Logo Texto */
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+/* COnfigurações da Logo Imagem */
+.logo img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Configurações dos Botões - Entrar e Buscar */
+.cabecalho-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+/* Configurações do quadradinho dos botões */
+.botao-cabecalho {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+/* Configuração da cor ao passar o mouse em cima */
+.botao-cabecalho:hover {
+    background-color: #0056b3;
+}
+
+.botao-cabecalho.botao-secondary {
+    background-color: #6c757d;
+}
+/* Configuração da cor ao passar o mouse em cima */
+.botao-cabecalho.botao-secondary:hover {
+    background-color: #545b62;
+}
+
+/* Navegação Menu */
+.nav-menu {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+/* Configuração de espaçamento entre a navegação */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+/* Configuração do texto da Navegação com Links, porém não tem nada linkado. */
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+/* Configuração da cor da ação do menu de navageação */
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* Conteúdo da página */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 30px;
+}
+
+/* Configuração de de espaçamento do Home > Pagina inicial */
+.breadcrumb {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Configuração do texto do Home > Pagina Inicial */
+.breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+}
+/* Configuração da ação - aparece uma linha embaixo do home. */
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Espaçamento/bordas - Menu de Filtros */
+.sidebar {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    height: fit-content;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+/* Filter-section é tipo o Label */
+/* Configuração do espaçamento entre o txto e o input  */
+.filter-section {
+    margin-bottom: 25px;
+}
+
+/* Configuração do texto. */
+.filter-section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #333;
+    font-weight: 600;
+}
+/* São dois sections, pois o mesmo tem as mesmas especificações de configuração, aí se utiliza os dois para ocupar menas linha de código */
+/* Configuração do espaçamento/borda desses dois section. */
+.filter-section select,
+.filter-section input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    transition: border-color 0.3s ease;
+}
+
+
+
+/* Foco no input - borda fica azul  ao clicar para colocar o ano por exemplo.*/
+.filter-section select:focus,
+.filter-section input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Input Caixa de seleção para marcar, por exemplo NOVO/USADO */
+/* Configuração de espaçamento/alinhamento */
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* Configuração do texto */
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+/* Configuração da caixa de seleção - o confere quando marca o novo e usado por exemplo. */
+.checkbox-group input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* INPUT para colocar o filtro de Preço Desejado */
+.price-range {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+/* COnfiguração do espaçamento /alinhamento */
+.price-range input {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* Input no filtro, porém com KM, Ano e Cilindrara (mesma pegada do select) */
+.year-range,
+.km-range,
+.cc-range {
+    display: flex;
+    gap: 10px;
+}
+
+.year-range input,
+.km-range input,
+.cc-range input {
+    flex: 1;
+}
+
+/* Contéudo principal - parte das motos. */
+.content-area {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Parte onde fica o titulo da parte das motos. Ou seja "MOTOS EM DESTAQUE" */
+.content-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Parte de configurações do Texto do Titulo */
+.content-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* Essa parte são os quadrados das motos.*/
+/* Configurações para fazer os 4 quadrados ao lado um do outro e com espaçamento entre eles */
+.motos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Quadrado da moto */
+/* Configurações das bordas do quadrado */
+.moto-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    background: white;
+}
+
+ /* Ações do quadrado */
+.moto-card:hover {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Configurações do quadrado onde vai a imagem da moto */
+.moto-image {
+    height: 180px;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #666;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Configurações da imagem da moto - Tamanho e centralização */
+.moto-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Etiqueta de preço da moto - Valor que fica verdinho na moto ali */
+/* Configurações do quadrado onde fica o valor e o texto do valor também */
+.price-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #28a745;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+/* Moto-info seria o section (para agrupar as informações) */
+/* Espaçamento entre eles */
+.moto-info {
+    padding: 15px;
+}
+
+/* Titulo da Moto */
+/* Configurações do texto */
+.moto-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+/* Configurações dos detalhes das motos */
+/* COnfigurações do texto */
+.moto-details {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+/* Especificações das motos, aqueles quadradinhos que fica em baixo da descrição, ex: Ano, cilindrada e KM */
+/* Espaçamento/alinhamento entre os quadrados. */
+.moto-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+/* Configurações do texto */
+.spec-tag {
+    background: #f8f9fa;
+    color: #495057;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+}

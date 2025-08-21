@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo das Motos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="cabecalho-container">
+            <div class="logo">
+                <img src="https://raichu-uploads.s3.amazonaws.com/logo_grau-motos_pkT9gt.png" alt="Grau Motos Logo">
+                Mundo das Motos
+            </div>
+            <div class="cabecalho-actions">
+                <button class="botao-cabecalho botao-secondary">Entrar</button>
+                <button class="botao-cabecalho">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-menu">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="#">Comprar</a></li>
+                <li><a href="#">Vender</a></li>
+                <li><a href="#">Assinar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="breadcrumb">
+            <a href="#">Home</a> > Página Inicial
+        </div>
+
+        <div class="sidebar">
+            <div class="filter-section">
+                <h3>Localização</h3>
+                <input type="text" placeholder="Digite sua cidade">
+            </div>
+
+            <div class="filter-section">
+                <h3>Moto Novas ou Usadas</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Novas</label>
+                    <label><input type="checkbox"> Usadas</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Ano da moto</h3>
+                <div class="year-range">
+                    <input type="number" placeholder="Ano mínimo">
+                    <input type="number" placeholder="Ano máximo">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Preço desejado</h3>
+                <div class="price-range">
+                    <input type="text" placeholder="Valor mín">
+                    <span>—</span>
+                    <input type="text" placeholder="Valor máx">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Quilometragem</h3>
+                <div class="km-range">
+                    <input type="text" placeholder="Km mín">
+                    <input type="text" placeholder="Km máx">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Cilindradas</h3>
+                <div class="cc-range">
+                    <input type="text" placeholder="Cil. mín">
+                    <input type="text" placeholder="Cil. máx">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Marca</h3>
+                <select>
+                    <option>Todas as marcas</option>
+                    <option>Honda</option>
+                    <option>Yamaha</option>
+                    <option>Kawasaki</option>
+                    <option>Suzuki</option>
+                    <option>BMW</option>
+                    <option>Ducati</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="content-area">
+            <div class="content-cabecalho">
+                <h2 class="content-title">Motos em destaque</h2>
+                
+            </div>
+
+            <div class="motos-grid">
+                <div class="moto-card">
+                    <div class="moto-image">
+                        <img src="https://www.honda.com.br/motos/sites/hda/files/2025-07/CB650R_E-clutch_still_vermelha.webp"
+                            alt="Honda CB 650R">
+                        <div class="price-badge">R$ 65.000</div>
+                    </div>
+                    <div class="moto-info">
+                        <h3 class="moto-title">Honda CB 650R</h3>
+                        <div class="moto-details">
+                            Moto ideial para uso urbano e estrada
+                        </div>
+                        <div class="moto-specs">
+                            <span class="spec-tag">2023</span>
+                            <span class="spec-tag">650cc</span>
+                            <span class="spec-tag">5.000km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="moto-card">
+                    <div class="moto-image">
+                        <img src="https://production.autoforce.com/uploads/version/profile_image/9553/comprar-metal-black_e168f83774.png"
+                            alt="Yamaha MT-07">
+                        <div class="price-badge">R$ 45.000</div>
+                    </div>
+                    <div class="moto-info">
+                        <h3 class="moto-title">Yamaha MT-07</h3>
+                        <div class="moto-details">
+                            Moto versátil para cidade e estrada
+                        </div>
+                        <div class="moto-specs">
+                            <span class="spec-tag">2022</span>
+                            <span class="spec-tag">689cc</span>
+                            <span class="spec-tag">8.500km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="moto-card">
+                    <div class="moto-image">
+                        <img src="https://storage.kawasaki.eu/public/kawasaki.eu/en-EU/model/23MY_Z400_GN1_STU__1_.png"
+                            alt="Kawasaki Z400">
+                        <div class="price-badge">R$ 35.000</div>
+                    </div>
+                    <div class="moto-info">
+                        <h3 class="moto-title">Kawasaki Z400</h3>
+                        <div class="moto-details">
+                            Ideal para iniciantes e uso urbano
+                        </div>
+                        <div class="moto-specs">
+                            <span class="spec-tag">2021</span>
+                            <span class="spec-tag">399cc</span>
+                            <span class="spec-tag">12.000km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="moto-card">
+                    <div class="moto-image">
+                        <img src="https://production.autoforce.com/uploads/version/profile_image/12181/model_main_webp_comprar-branco-motorsport_16e36d60d3.png.webp"
+                            alt="BMW S1000RR">
+                        <div class="price-badge">R$ 85.000</div>
+                    </div>
+                    <div class="moto-info">
+                        <h3 class="moto-title">BMW S1000RR</h3>
+                        <div class="moto-details">
+                            Super Moto de alta cilindrada
+                        </div>
+                        <div class="moto-specs">
+                            <span class="spec-tag">2023</span>
+                            <span class="spec-tag">999cc</span>
+                            <span class="spec-tag">2.500km</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
